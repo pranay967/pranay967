@@ -6,9 +6,8 @@ Building production-grade LLM systems, multi-agent workflows, and data-driven AP
 </p>
 
 <p align="center">
-  <a href="[https://www.linkedin.com/in/YOUR-LINKEDIN](https://www.linkedin.com/in/pranaykumarkaranam/)"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/pranaykumarkaranam/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:karanampranay@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="[https://YOUR-PORTFOLIO.com](https://www.linkedin.com/in/pranaykumarkaranam/)"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
 </p>
 
 <p align="center">
@@ -42,14 +41,12 @@ Building production-grade LLM systems, multi-agent workflows, and data-driven AP
 
 ## 📌 Featured Projects
 
-> Replace the placeholders below with your best 3-4 repositories. Recruiters look here first.
-
 | Project | Description | Tech Stack |
 |---------|-------------|------------|
-| 🔗 [**Document Processing**]([https://github.com/YOUR-USERNAME/REPO-1](https://github.com/pranay967/PDF_Classifiaction_Extraction)) | One line on the problem solved and the outcome (e.g., multi-agent research assistant that cut manual research time by X%) | `LangGraph` `LangChain` `OpenAI` `FastAPI` |
-| 🔗 [**Application ChatBot**]([https://github.com/YOUR-USERNAME/REPO-2](https://github.com/PranayKumar1610/Retrival-Augmented-Generation)) | One line (e.g., RAG chatbot over enterprise documents with source citations) | `RAG` `Vector DB` `Python` `Docker` |
-| 🔗 [**EDI Automation**]([https://github.com/YOUR-USERNAME/REPO-3](https://github.com/PranayKumar1610/MapAccelerator)) | One line (e.g., EDI server exposing database and API tools to an LLM agent) | `EDI` `Python` `SQL Server` |
-| 🔗 [**Load Board & Browser Agent**]([https://github.com/YOUR-USERNAME/REPO-4](https://github.com/PranayKumar1610/BrowserAgent)) | One line (e.g., VLM model for classification of question and retrieve information from Load Board) | `Gen AI` `Agentic AI` `FastAPI` `Python` |
+| 🔗 [**Document Processing**](https://github.com/pranay967/PDF_Classifiaction_Extraction) | Classifies PDF documents and extracts structured data from them using LLMs, replacing manual document handling | `LangGraph` `LangChain` `OpenAI` `FastAPI` |
+| 🔗 [**Application ChatBot**](https://github.com/PranayKumar1610/Retrival-Augmented-Generation) | RAG-based chatbot that answers questions grounded in application documents | `RAG` `Vector DB` `Python` `Docker` |
+| 🔗 [**EDI Automation**](https://github.com/PranayKumar1610/MapAccelerator) | Automates EDI mapping work with Python and LLMs, backed by SQL Server | `EDI` `Python` `SQL Server` |
+| 🔗 [**Load Board & Browser Agent**](https://github.com/PranayKumar1610/BrowserAgent) | Browser agent that uses a vision-language model to classify user questions and retrieve information from a load board | `Gen AI` `Agentic AI` `FastAPI` `Python` |
 
 ---
 
@@ -97,6 +94,7 @@ Building production-grade LLM systems, multi-agent workflows, and data-driven AP
 <summary><b>🛢️ Databases</b></summary>
 &nbsp;
 
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
@@ -147,4 +145,4 @@ Building production-grade LLM systems, multi-agent workflows, and data-driven AP
 ## 📫 Let's Connect
 
 I'm happy to talk about Agentic AI, GenAI systems, or collaboration opportunities.
-Reach me on [LinkedIn]([https://www.linkedin.com/in/YOUR-LINKEDIN](https://www.linkedin.com/in/pranaykumarkaranam/)) or at **karanampranay@gmail.com**.
+Reach me on [LinkedIn](https://www.linkedin.com/in/pranaykumarkaranam/) or at **karanampranay@gmail.com**.
