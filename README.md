@@ -6,9 +6,9 @@ Building production-grade LLM systems, multi-agent workflows, and data-driven AP
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:YOUR-EMAIL@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://YOUR-PORTFOLIO.com"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
+  <a href="[https://www.linkedin.com/in/YOUR-LINKEDIN](https://www.linkedin.com/in/pranaykumarkaranam/)"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:karanampranay@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="[https://YOUR-PORTFOLIO.com](https://www.linkedin.com/in/pranaykumarkaranam/)"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
 </p>
 
 <p align="center">
@@ -46,10 +46,10 @@ Building production-grade LLM systems, multi-agent workflows, and data-driven AP
 
 | Project | Description | Tech Stack |
 |---------|-------------|------------|
-| 🔗 [**Project 1 Name**](https://github.com/YOUR-USERNAME/REPO-1) | One line on the problem solved and the outcome (e.g., multi-agent research assistant that cut manual research time by X%) | `LangGraph` `LangChain` `OpenAI` `FastAPI` |
-| 🔗 [**Project 2 Name**](https://github.com/YOUR-USERNAME/REPO-2) | One line (e.g., RAG chatbot over enterprise documents with source citations) | `RAG` `Vector DB` `Python` `Docker` |
-| 🔗 [**Project 3 Name**](https://github.com/YOUR-USERNAME/REPO-3) | One line (e.g., MCP server exposing database and API tools to an LLM agent) | `MCP` `Python` `PostgreSQL` |
-| 🔗 [**Project 4 Name**](https://github.com/YOUR-USERNAME/REPO-4) | One line (e.g., ML model for prediction/classification with X metric) | `Scikit-learn` `Pandas` `FastAPI` |
+| 🔗 [**Document Processing**]([https://github.com/YOUR-USERNAME/REPO-1](https://github.com/pranay967/PDF_Classifiaction_Extraction)) | One line on the problem solved and the outcome (e.g., multi-agent research assistant that cut manual research time by X%) | `LangGraph` `LangChain` `OpenAI` `FastAPI` |
+| 🔗 [**Application ChatBot**]([https://github.com/YOUR-USERNAME/REPO-2](https://github.com/PranayKumar1610/Retrival-Augmented-Generation)) | One line (e.g., RAG chatbot over enterprise documents with source citations) | `RAG` `Vector DB` `Python` `Docker` |
+| 🔗 [**EDI Automation**]([https://github.com/YOUR-USERNAME/REPO-3](https://github.com/PranayKumar1610/MapAccelerator)) | One line (e.g., EDI server exposing database and API tools to an LLM agent) | `EDI` `Python` `SQL Server` |
+| 🔗 [**Load Board & Browser Agent**]([https://github.com/YOUR-USERNAME/REPO-4](https://github.com/PranayKumar1610/BrowserAgent)) | One line (e.g., VLM model for classification of question and retrieve information from Load Board) | `Gen AI` `Agentic AI` `FastAPI` `Python` |
 
 ---
 
@@ -138,8 +138,8 @@ Building production-grade LLM systems, multi-agent workflows, and data-driven AP
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR-USERNAME&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-USERNAME&layout=compact&hide_border=true" alt="Top languages">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=pranay967&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats">
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pranay967&layout=compact&hide_border=true" alt="Top languages">
 </p>
 
 ---
@@ -147,4 +147,4 @@ Building production-grade LLM systems, multi-agent workflows, and data-driven AP
 ## 📫 Let's Connect
 
 I'm happy to talk about Agentic AI, GenAI systems, or collaboration opportunities.
-Reach me on [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN) or at **YOUR-EMAIL@example.com**.
+Reach me on [LinkedIn]([https://www.linkedin.com/in/YOUR-LINKEDIN](https://www.linkedin.com/in/pranaykumarkaranam/)) or at **karanampranay@gmail.com**.
